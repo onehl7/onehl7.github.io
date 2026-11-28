@@ -1,6 +1,18 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "published": "2026-11-28 17:45:59"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+    "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "published": "2026-11-28 15:32:49"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "pCloud confirms password manager hack after suspicious login alerts",
     "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
     "published": "2026-11-27 19:26:04"
@@ -16,17 +28,5 @@
     "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
     "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
     "published": "2026-11-27 17:06:13"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-    "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-    "published": "2026-11-27 15:09:40"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-    "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-    "published": "2026-11-27 15:00:10"
   }
 ]
