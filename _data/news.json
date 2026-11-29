@@ -1,6 +1,18 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+    "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "published": "2026-11-29 15:16:42"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+    "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "published": "2026-11-29 14:20:29"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "College Board confirms data breach after unauthorized password changes",
     "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
     "published": "2026-11-28 17:45:59"
@@ -16,17 +28,5 @@
     "title": "pCloud confirms password manager hack after suspicious login alerts",
     "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
     "published": "2026-11-27 19:26:04"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "New Boston Scientific data breach exposes personal, medical info",
-    "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-    "published": "2026-11-27 18:57:42"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-    "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-    "published": "2026-11-27 17:06:13"
   }
 ]
