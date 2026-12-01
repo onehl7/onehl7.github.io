@@ -1,50 +1,62 @@
 [
   {
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "link": "https://huggingface.co/blog/video-trainium3",
-    "published": "2026-11-27 00:00:00",
-    "source": "Hugging Face Blog"
-  },
-  {
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "published": "2026-11-26 11:37:17",
-    "source": "Hugging Face Blog"
-  },
-  {
-    "title": "AI is straining America’s open records systems",
-    "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-    "published": "2026-11-25 10:00:00",
+    "title": "Securing the enterprise with AI detection and response",
+    "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "published": "2026-12-01 13:00:00",
     "source": "MIT Technology Review AI"
   },
   {
-    "title": "How Gemini is changing the game for Golden State's organization and fans.",
-    "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-    "published": "2026-11-24 16:00:00",
-    "source": "Google AI Blog"
-  },
-  {
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "published": "2026-11-24 13:00:00",
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Searching for distant planets with Astra",
-    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "published": "2026-11-24 11:00:00",
-    "source": "OpenAI News"
-  },
-  {
-    "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-    "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-    "published": "2026-11-23 17:36:08",
+    "title": "Raising the stakes for enterprise networks with AI modernization",
+    "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "published": "2026-12-01 12:00:00",
     "source": "MIT Technology Review AI"
   },
   {
-    "title": "A more tailored Google Search that’s uniquely yours",
-    "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-    "published": "2026-11-23 17:00:00",
+    "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+    "link": "https://arxiv.org/abs/2611.38066",
+    "published": "2026-12-01 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+    "link": "https://arxiv.org/abs/2611.38092",
+    "published": "2026-12-01 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "published": "2026-11-30 22:15:02",
+    "source": "Hugging Face Blog"
+  },
+  {
+    "title": "How agents are reshaping software engineering",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "published": "2026-11-30 17:00:00",
     "source": "Google AI Blog"
+  },
+  {
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "link": "https://huggingface.co/blog/allenai/olmicro",
+    "published": "2026-11-30 16:17:39",
+    "source": "Hugging Face Blog"
+  },
+  {
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "published": "2026-11-30 15:00:00",
+    "source": "Google AI Blog"
+  },
+  {
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "link": "https://openai.com/business/customer-stories/netomi-2026",
+    "published": "2026-11-30 08:00:00",
+    "source": "OpenAI News"
+  },
+  {
+    "title": "People must remain in control of the future",
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "published": "2026-11-30 00:00:00",
+    "source": "OpenAI News"
   }
 ]
