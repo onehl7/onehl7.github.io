@@ -1,33 +1,51 @@
 [
   {
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "link": "https://huggingface.co/blog/allenai/molmoweb2",
+    "published": "2026-12-02 15:59:23",
+    "source": "Hugging Face Blog"
+  },
+  {
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "published": "2026-12-02 15:06:47",
+    "source": "Hugging Face Blog"
+  },
+  {
+    "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+    "link": "https://arxiv.org/abs/2612.00004",
+    "published": "2026-12-02 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+    "link": "https://arxiv.org/abs/2612.00012",
+    "published": "2026-12-02 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "Bringing dots to more people in ChatGPT",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "published": "2026-12-02 00:00:00",
+    "source": "OpenAI News"
+  },
+  {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "published": "2026-12-01 16:30:00",
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Building the next cognitive network",
+    "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "published": "2026-12-01 15:00:00",
+    "source": "MIT Technology Review AI"
+  },
+  {
     "title": "Securing the enterprise with AI detection and response",
     "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
     "published": "2026-12-01 13:00:00",
     "source": "MIT Technology Review AI"
-  },
-  {
-    "title": "Raising the stakes for enterprise networks with AI modernization",
-    "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-    "published": "2026-12-01 12:00:00",
-    "source": "MIT Technology Review AI"
-  },
-  {
-    "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
-    "link": "https://arxiv.org/abs/2611.38066",
-    "published": "2026-12-01 05:00:00",
-    "source": "arXiv AI"
-  },
-  {
-    "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
-    "link": "https://arxiv.org/abs/2611.38092",
-    "published": "2026-12-01 05:00:00",
-    "source": "arXiv AI"
-  },
-  {
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "published": "2026-11-30 22:15:02",
-    "source": "Hugging Face Blog"
   },
   {
     "title": "How agents are reshaping software engineering",
@@ -36,27 +54,9 @@
     "source": "Google AI Blog"
   },
   {
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "link": "https://huggingface.co/blog/allenai/olmicro",
-    "published": "2026-11-30 16:17:39",
-    "source": "Hugging Face Blog"
-  },
-  {
     "title": "We're rolling out a new model training control for Search Services History.",
     "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
     "published": "2026-11-30 15:00:00",
     "source": "Google AI Blog"
-  },
-  {
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "link": "https://openai.com/business/customer-stories/netomi-2026",
-    "published": "2026-11-30 08:00:00",
-    "source": "OpenAI News"
-  },
-  {
-    "title": "People must remain in control of the future",
-    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "published": "2026-11-30 00:00:00",
-    "source": "OpenAI News"
   }
 ]
