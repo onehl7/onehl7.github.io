@@ -1,6 +1,18 @@
 [
   {
     "source": "NASA",
+    "title": "APOD: 2026 December 4 \u2013 Northern Mercury from BepiColombo",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+    "published": "2026-12-04 05:05:00"
+  },
+  {
+    "source": "NASA",
+    "title": "Major Storm Soaks Southern California",
+    "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+    "published": "2026-12-04 05:01:00"
+  },
+  {
+    "source": "NASA",
     "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
     "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
     "published": "2026-12-03 21:14:28"
@@ -16,17 +28,5 @@
     "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
     "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
     "published": "2026-12-03 18:00:00"
-  },
-  {
-    "source": "NASA",
-    "title": "I Am Artemis: Patricia Ortiz",
-    "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
-    "published": "2026-12-03 17:00:00"
-  },
-  {
-    "source": "NASA",
-    "title": "Astronaut Installs IROSA",
-    "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-    "published": "2026-12-03 15:40:36"
   }
 ]
