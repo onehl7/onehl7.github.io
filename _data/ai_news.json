@@ -1,5 +1,23 @@
 [
   {
+    "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+    "link": "https://arxiv.org/abs/2612.04372",
+    "published": "2026-12-04 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+    "link": "https://arxiv.org/abs/2612.04420",
+    "published": "2026-12-04 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "link": "https://huggingface.co/blog/qwen4",
+    "published": "2026-12-04 00:00:00",
+    "source": "Hugging Face Blog"
+  },
+  {
     "title": "Introducing mid-conversation instructions in the Gemini API",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
     "published": "2026-12-03 18:00:00",
@@ -40,23 +58,5 @@
     "link": "https://openai.com/index/how-we-measure-alignment",
     "published": "2026-12-03 12:00:00",
     "source": "OpenAI News"
-  },
-  {
-    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "published": "2026-12-03 05:01:31",
-    "source": "Hugging Face Blog"
-  },
-  {
-    "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-    "link": "https://arxiv.org/abs/2612.02471",
-    "published": "2026-12-03 05:00:00",
-    "source": "arXiv AI"
-  },
-  {
-    "title": "A possible path towards intelligence",
-    "link": "https://arxiv.org/abs/2612.02533",
-    "published": "2026-12-03 05:00:00",
-    "source": "arXiv AI"
   }
 ]
