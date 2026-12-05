@@ -1,6 +1,24 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "published": "2026-12-05 19:29:11"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "published": "2026-12-05 15:05:15"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+    "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "published": "2026-12-05 14:10:19"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "G.SKILL website hacked to distribute malware in software downloads",
     "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
     "published": "2026-12-04 21:56:42"
@@ -10,23 +28,5 @@
     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
     "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
     "published": "2026-12-04 19:18:19"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-    "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-    "published": "2026-12-04 18:09:49"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-    "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-    "published": "2026-12-04 15:00:10"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-    "published": "2026-12-04 14:15:23"
   }
 ]
