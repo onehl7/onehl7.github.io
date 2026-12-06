@@ -1,6 +1,12 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "published": "2026-12-05 20:33:30"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
     "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
     "published": "2026-12-05 19:29:11"
@@ -22,11 +28,5 @@
     "title": "G.SKILL website hacked to distribute malware in software downloads",
     "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
     "published": "2026-12-04 21:56:42"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-    "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-    "published": "2026-12-04 19:18:19"
   }
 ]
