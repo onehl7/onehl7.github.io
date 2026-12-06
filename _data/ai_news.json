@@ -1,5 +1,11 @@
 [
   {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "published": "2026-12-05 09:00:00",
+    "source": "OpenAI News"
+  },
+  {
     "title": "Expanding AI access for California’s public servants",
     "link": "https://openai.com/index/expanding-ai-access-california-government",
     "published": "2026-12-04 16:00:00",
@@ -10,12 +16,6 @@
     "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
     "published": "2026-12-04 15:30:06",
     "source": "Hugging Face Blog"
-  },
-  {
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "published": "2026-12-04 00:00:00",
-    "source": "OpenAI News"
   },
   {
     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
