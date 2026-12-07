@@ -1,6 +1,18 @@
 [
   {
     "source": "NASA",
+    "title": "APOD: 2026 December 7 \u2013 Deep Andromeda",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+    "published": "2026-12-07 05:05:00"
+  },
+  {
+    "source": "NASA",
+    "title": "A Greener Anatahan",
+    "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+    "published": "2026-12-07 05:00:00"
+  },
+  {
+    "source": "NASA",
     "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
     "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
     "published": "2026-12-06 05:05:00"
@@ -16,17 +28,5 @@
     "title": "Sols 5091-5096: The Little Camera That Could",
     "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
     "published": "2026-12-05 00:20:06"
-  },
-  {
-    "source": "NASA",
-    "title": "Artemis III Crew Inspects Orion",
-    "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-    "published": "2026-12-04 17:19:39"
-  },
-  {
-    "source": "NASA",
-    "title": "NASA, Italy to Provide Update on Moon Base Plans",
-    "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-    "published": "2026-12-04 15:22:27"
   }
 ]
