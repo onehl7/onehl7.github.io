@@ -2,14 +2,44 @@
   {
     "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
     "link": "https://arxiv.org/abs/2612.06323",
-    "published": "2026-12-07 05:00:00",
+    "published": "2026-12-08 05:00:00",
     "source": "arXiv AI"
   },
   {
     "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
     "link": "https://arxiv.org/abs/2612.06327",
-    "published": "2026-12-07 05:00:00",
+    "published": "2026-12-08 05:00:00",
     "source": "arXiv AI"
+  },
+  {
+    "title": "Post-quantum SSH on the Hub",
+    "link": "https://huggingface.co/blog/ssh-post-quantum",
+    "published": "2026-12-08 00:00:00",
+    "source": "Hugging Face Blog"
+  },
+  {
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "published": "2026-12-07 18:28:21",
+    "source": "MIT Technology Review AI"
+  },
+  {
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "published": "2026-12-07 18:00:00",
+    "source": "Google AI Blog"
+  },
+  {
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "published": "2026-12-07 11:21:08",
+    "source": "MIT Technology Review AI"
+  },
+  {
+    "title": "Harness Adapters for All, Now!",
+    "link": "https://huggingface.co/blog/harness-adapters-for-all",
+    "published": "2026-12-07 00:00:00",
+    "source": "Hugging Face Blog"
   },
   {
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -24,39 +54,9 @@
     "source": "OpenAI News"
   },
   {
-    "title": "Ash: a leading Physical AI model built for the edge",
-    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "published": "2026-12-04 15:30:06",
-    "source": "Hugging Face Blog"
-  },
-  {
-    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-    "link": "https://huggingface.co/blog/qwen4",
-    "published": "2026-12-04 00:00:00",
-    "source": "Hugging Face Blog"
-  },
-  {
     "title": "Introducing mid-conversation instructions in the Gemini API",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
     "published": "2026-12-03 18:00:00",
     "source": "Google AI Blog"
-  },
-  {
-    "title": "The latest AI news we announced in November 2026",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-    "published": "2026-12-03 17:00:00",
-    "source": "Google AI Blog"
-  },
-  {
-    "title": "Rethinking governance for AI at scale",
-    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-    "published": "2026-12-03 14:00:00",
-    "source": "MIT Technology Review AI"
-  },
-  {
-    "title": "Building for two complementary modes of AI work",
-    "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-    "published": "2026-12-03 14:00:00",
-    "source": "MIT Technology Review AI"
   }
 ]
