@@ -1,33 +1,45 @@
 [
   {
     "source": "The Quantum Insider",
-    "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
-    "link": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
-    "published": "2026-12-06 09:31:34"
+    "title": "Equal1 Selected for EuroHPC Quantum Computing Grand Challenge",
+    "link": "https://thequantuminsider.com/2026/12/08/equal1-selected-eurohpc-quantum-computing-grand-challenge/",
+    "published": "2026-12-08 09:38:04"
   },
   {
     "source": "The Quantum Insider",
-    "title": "UK Backs 11 Firms With \u00a3140 Million to Build and Test Quantum Computers",
-    "link": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
-    "published": "2026-12-05 15:44:43"
+    "title": "Quobly Raises Additional \u20ac25 Million, Expands Series A to \u20ac140 Million ($152 Million)",
+    "link": "https://thequantuminsider.com/2026/12/08/quobly-raises-additional-e25-million-expands-series-a-to-e140-million-152-million/",
+    "published": "2026-12-08 09:25:27"
   },
   {
     "source": "The Quantum Insider",
-    "title": "Rigetti Wins UK Quantum Computing Contract Worth Up to \u00a38.4 Million",
-    "link": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
-    "published": "2026-12-05 15:39:11"
+    "title": "NSF Selects Seven Teams for Scientific Instrumentation X-Labs Programme",
+    "link": "https://thequantuminsider.com/2026/12/08/nsf-seven-teams-scientific-instrumentation-x-labs/",
+    "published": "2026-12-08 09:25:05"
   },
   {
     "source": "The Quantum Insider",
-    "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
-    "link": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
-    "published": "2026-12-05 15:26:51"
+    "title": "Qualla Labs Selected for NSF Programme to Advance Quantum Biosensing",
+    "link": "https://thequantuminsider.com/2026/12/08/qualla-labs-nsf-quantum-biosensing-programme/",
+    "published": "2026-12-08 09:13:38"
   },
   {
     "source": "The Quantum Insider",
-    "title": "Diraq Expands Into UK With \u00a314 Million Quantum Computing Contract",
-    "link": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
-    "published": "2026-12-05 15:17:20"
+    "title": "DeepCyte and QT Sense Partner to Detect Drug Toxicity Earlier",
+    "link": "https://thequantuminsider.com/2026/12/08/deepcyte-and-qt-sense-partner-to-detect-drug-toxicity-earlier/",
+    "published": "2026-12-08 09:09:18"
+  },
+  {
+    "source": "ScienceDaily (Quantum Computing)",
+    "title": "Stretching diamonds unlocks a hidden quantum power",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+    "published": "2026-12-07 09:43:30"
+  },
+  {
+    "source": "ScienceDaily (Quantum Computing)",
+    "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+    "published": "2026-12-06 22:57:23"
   },
   {
     "source": "ScienceDaily (Quantum Computing)",
@@ -46,17 +58,5 @@
     "title": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
     "link": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
     "published": "2026-11-25 10:06:22"
-  },
-  {
-    "source": "ScienceDaily (Quantum Computing)",
-    "title": "A material just one atom thick reveals a strange quantum secret",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261115085554.htm",
-    "published": "2026-11-17 01:25:39"
-  },
-  {
-    "source": "ScienceDaily (Quantum Computing)",
-    "title": "Physicists defy expectations by controlling the magnetic heart of a single atom",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261114202232.htm",
-    "published": "2026-11-16 02:56:02"
   }
 ]
