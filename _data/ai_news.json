@@ -1,15 +1,51 @@
 [
   {
-    "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-    "link": "https://arxiv.org/abs/2612.06323",
-    "published": "2026-12-08 05:00:00",
+    "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+    "link": "https://arxiv.org/abs/2612.11759",
+    "published": "2026-12-09 05:00:00",
     "source": "arXiv AI"
   },
   {
-    "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-    "link": "https://arxiv.org/abs/2612.06327",
-    "published": "2026-12-08 05:00:00",
+    "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+    "link": "https://arxiv.org/abs/2612.11765",
+    "published": "2026-12-09 05:00:00",
     "source": "arXiv AI"
+  },
+  {
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "link": "https://huggingface.co/blog/allenai/specter3",
+    "published": "2026-12-08 20:06:21",
+    "source": "Hugging Face Blog"
+  },
+  {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "published": "2026-12-08 18:00:00",
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "published": "2026-12-08 17:00:00",
+    "source": "Google AI Blog"
+  },
+  {
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "published": "2026-12-08 17:00:00",
+    "source": "Google AI Blog"
+  },
+  {
+    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+    "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "published": "2026-12-08 17:00:00",
+    "source": "MIT Technology Review AI"
+  },
+  {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "published": "2026-12-08 08:00:00",
+    "source": "OpenAI News"
   },
   {
     "title": "Post-quantum SSH on the Hub",
@@ -22,41 +58,5 @@
     "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
     "published": "2026-12-07 18:28:21",
     "source": "MIT Technology Review AI"
-  },
-  {
-    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-    "published": "2026-12-07 18:00:00",
-    "source": "Google AI Blog"
-  },
-  {
-    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-    "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-    "published": "2026-12-07 11:21:08",
-    "source": "MIT Technology Review AI"
-  },
-  {
-    "title": "Harness Adapters for All, Now!",
-    "link": "https://huggingface.co/blog/harness-adapters-for-all",
-    "published": "2026-12-07 00:00:00",
-    "source": "Hugging Face Blog"
-  },
-  {
-    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-    "published": "2026-12-05 09:00:00",
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Expanding AI access for California’s public servants",
-    "link": "https://openai.com/index/expanding-ai-access-california-government",
-    "published": "2026-12-04 16:00:00",
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Introducing mid-conversation instructions in the Gemini API",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-    "published": "2026-12-03 18:00:00",
-    "source": "Google AI Blog"
   }
 ]
