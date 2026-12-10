@@ -1,32 +1,32 @@
 [
   {
     "source": "Bleeping Computer",
-    "title": "Microsoft fixes boot issues caused by recent Windows updates",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-    "published": "2026-12-09 09:44:22"
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+    "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+    "published": "2026-12-09 23:05:10"
   },
   {
     "source": "Bleeping Computer",
-    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-    "published": "2026-12-09 09:00:37"
+    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+    "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+    "published": "2026-12-09 20:57:15"
   },
   {
     "source": "Bleeping Computer",
-    "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-    "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-    "published": "2026-12-09 08:25:38"
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
+    "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+    "published": "2026-12-09 20:11:08"
   },
   {
     "source": "Bleeping Computer",
-    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-    "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-    "published": "2026-12-08 22:56:57"
+    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+    "published": "2026-12-09 15:52:58"
   },
   {
     "source": "Bleeping Computer",
-    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-    "published": "2026-12-08 22:26:09"
+    "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+    "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+    "published": "2026-12-09 15:01:11"
   }
 ]
