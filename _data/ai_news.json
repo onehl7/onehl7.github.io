@@ -1,50 +1,50 @@
 [
   {
-    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-    "published": "2026-12-10 09:18:08",
+    "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+    "link": "https://arxiv.org/abs/2612.15599",
+    "published": "2026-12-11 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+    "link": "https://arxiv.org/abs/2612.15625",
+    "published": "2026-12-11 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "link": "https://huggingface.co/blog/hf-s3ream",
+    "published": "2026-12-11 00:00:00",
     "source": "Hugging Face Blog"
   },
   {
-    "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-    "link": "https://arxiv.org/abs/2612.13797",
-    "published": "2026-12-10 05:00:00",
-    "source": "arXiv AI"
+    "title": "The Open Data Behind Nemotron Models",
+    "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "published": "2026-12-10 19:15:09",
+    "source": "Hugging Face Blog"
   },
   {
-    "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
-    "link": "https://arxiv.org/abs/2612.13798",
-    "published": "2026-12-10 05:00:00",
-    "source": "arXiv AI"
-  },
-  {
-    "title": "Try your Google AI Ultra plan in eligible coding agents",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "published": "2026-12-09 22:30:00",
+    "title": "New updates to SynthID Detector",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "published": "2026-12-10 17:00:00",
     "source": "Google AI Blog"
   },
   {
-    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-    "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-    "published": "2026-12-09 19:14:53",
-    "source": "Hugging Face Blog"
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "published": "2026-12-10 17:00:00",
+    "source": "Google AI Blog"
   },
   {
-    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "published": "2026-12-09 18:00:00",
+    "title": "Investing in San Francisco",
+    "link": "https://openai.com/index/investing-in-san-francisco-housing",
+    "published": "2026-12-10 15:00:00",
     "source": "OpenAI News"
   },
   {
-    "title": "We’re co-designing an AI research assistant for policymakers.",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-    "published": "2026-12-09 17:00:00",
-    "source": "Google AI Blog"
-  },
-  {
-    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "published": "2026-12-09 16:00:00",
+    "title": "Honoring human rights defenders",
+    "link": "https://openai.com/index/honoring-human-rights-defenders",
+    "published": "2026-12-10 14:00:00",
     "source": "OpenAI News"
   },
   {
