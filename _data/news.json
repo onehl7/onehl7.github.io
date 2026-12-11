@@ -1,32 +1,32 @@
 [
   {
     "source": "Bleeping Computer",
-    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-    "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-    "published": "2026-12-09 23:05:10"
+    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+    "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "published": "2026-12-10 23:15:51"
   },
   {
     "source": "Bleeping Computer",
-    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-    "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-    "published": "2026-12-09 20:57:15"
+    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+    "published": "2026-12-10 22:37:40"
   },
   {
     "source": "Bleeping Computer",
-    "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
-    "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-    "published": "2026-12-09 20:11:08"
+    "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+    "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+    "published": "2026-12-10 21:38:10"
   },
   {
     "source": "Bleeping Computer",
-    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-    "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-    "published": "2026-12-09 15:52:58"
+    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+    "published": "2026-12-10 20:18:19"
   },
   {
     "source": "Bleeping Computer",
-    "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-    "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-    "published": "2026-12-09 15:01:11"
+    "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+    "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+    "published": "2026-12-10 19:39:59"
   }
 ]
