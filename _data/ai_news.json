@@ -2,25 +2,43 @@
   {
     "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
     "link": "https://arxiv.org/abs/2612.15599",
-    "published": "2026-12-11 05:00:00",
+    "published": "2026-12-12 05:00:00",
     "source": "arXiv AI"
   },
   {
     "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
     "link": "https://arxiv.org/abs/2612.15625",
-    "published": "2026-12-11 05:00:00",
+    "published": "2026-12-12 05:00:00",
     "source": "arXiv AI"
+  },
+  {
+    "title": "Introducing GPT‑6.3 Astra",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "published": "2026-12-11 19:00:00",
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Why dim software factories are the way forward",
+    "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "published": "2026-12-11 18:23:07",
+    "source": "MIT Technology Review AI"
+  },
+  {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "published": "2026-12-11 00:00:00",
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "link": "https://huggingface.co/blog/training-swarms-part-2",
+    "published": "2026-12-11 00:00:00",
+    "source": "Hugging Face Blog"
   },
   {
     "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
     "link": "https://huggingface.co/blog/hf-s3ream",
     "published": "2026-12-11 00:00:00",
-    "source": "Hugging Face Blog"
-  },
-  {
-    "title": "The Open Data Behind Nemotron Models",
-    "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "published": "2026-12-10 19:15:09",
     "source": "Hugging Face Blog"
   },
   {
@@ -36,27 +54,9 @@
     "source": "Google AI Blog"
   },
   {
-    "title": "Investing in San Francisco",
-    "link": "https://openai.com/index/investing-in-san-francisco-housing",
-    "published": "2026-12-10 15:00:00",
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Honoring human rights defenders",
-    "link": "https://openai.com/index/honoring-human-rights-defenders",
-    "published": "2026-12-10 14:00:00",
-    "source": "OpenAI News"
-  },
-  {
     "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
     "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
     "published": "2026-12-09 14:54:05",
-    "source": "MIT Technology Review AI"
-  },
-  {
-    "title": "Fraud prevention as a catalyst for growth",
-    "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-    "published": "2026-12-09 14:22:13",
     "source": "MIT Technology Review AI"
   }
 ]
