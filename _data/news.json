@@ -1,6 +1,24 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "published": "2026-12-12 17:50:56"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "published": "2026-12-12 15:16:54"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "published": "2026-12-12 14:10:19"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
     "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
     "published": "2026-12-11 20:16:48"
@@ -10,23 +28,5 @@
     "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
     "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
     "published": "2026-12-11 19:28:28"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Czech government shuts down IT systems to contain cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-    "published": "2026-12-11 18:20:25"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Unpatched critical orjson Python library flaws allow code execution",
-    "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-    "published": "2026-12-11 17:48:35"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "FL Studio tells users 'please update' to fix code execution flaw",
-    "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-    "published": "2026-12-11 17:30:58"
   }
 ]
