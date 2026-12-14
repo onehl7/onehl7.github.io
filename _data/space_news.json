@@ -1,6 +1,24 @@
 [
   {
     "source": "NASA",
+    "title": "APOD: 2026 December 14 \u2013 Wings of the Seagull Nebula",
+    "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+    "published": "2026-12-14 05:05:00"
+  },
+  {
+    "source": "NASA",
+    "title": "Record Heat in California\u2019s Coastal Waters",
+    "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+    "published": "2026-12-14 05:01:00"
+  },
+  {
+    "source": "NASA",
+    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+    "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+    "published": "2026-12-13 16:59:26"
+  },
+  {
+    "source": "NASA",
     "title": "APOD: 2026 December 13 \u2013 Geminid Meteors over MAGIC Telescopes",
     "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
     "published": "2026-12-13 05:05:00"
@@ -10,23 +28,5 @@
     "title": "APOD: 2026 December 12 \u2013 Phaethon\u2019s Brood",
     "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
     "published": "2026-12-12 05:05:00"
-  },
-  {
-    "source": "NASA",
-    "title": "Historical Wind Tunnel Gallery",
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-    "published": "2026-12-11 19:22:28"
-  },
-  {
-    "source": "NASA",
-    "title": "Basic Object Motion",
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-    "published": "2026-12-11 17:05:34"
-  },
-  {
-    "source": "NASA",
-    "title": "Motion of Free Falling Object",
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-    "published": "2026-12-11 17:04:57"
   }
 ]
