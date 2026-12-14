@@ -1,5 +1,23 @@
 [
   {
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "published": "2026-12-14 10:00:00",
+    "source": "MIT Technology Review AI"
+  },
+  {
+    "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+    "link": "https://arxiv.org/abs/2612.17398",
+    "published": "2026-12-14 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "LLMs as Automated Trading Strategy Generators",
+    "link": "https://arxiv.org/abs/2612.17405",
+    "published": "2026-12-14 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
     "title": "Introducing GPT‑6.3 Astra",
     "link": "https://openai.com/index/introducing-gpt-6-3-astra",
     "published": "2026-12-11 19:00:00",
@@ -40,11 +58,5 @@
     "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
     "published": "2026-12-10 17:00:00",
     "source": "Google AI Blog"
-  },
-  {
-    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-    "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-    "published": "2026-12-09 14:54:05",
-    "source": "MIT Technology Review AI"
   }
 ]
