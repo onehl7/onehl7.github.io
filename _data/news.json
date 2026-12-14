@@ -1,6 +1,12 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+    "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+    "published": "2026-12-13 15:26:13"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "EVE Online data breach exposes players' real-world identities",
     "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
     "published": "2026-12-12 17:50:56"
@@ -22,11 +28,5 @@
     "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
     "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
     "published": "2026-12-11 20:16:48"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-    "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-    "published": "2026-12-11 19:28:28"
   }
 ]
