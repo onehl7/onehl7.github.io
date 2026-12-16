@@ -1,32 +1,32 @@
 [
   {
     "source": "Bleeping Computer",
-    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-    "published": "2026-12-15 20:53:52"
+    "title": "Resy dining reservation service taken offline after security incident",
+    "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+    "published": "2026-12-16 20:46:03"
   },
   {
     "source": "Bleeping Computer",
-    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-    "published": "2026-12-15 20:00:03"
+    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+    "published": "2026-12-16 20:42:34"
   },
   {
     "source": "Bleeping Computer",
-    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-    "published": "2026-12-15 16:18:25"
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "published": "2026-12-16 19:04:36"
   },
   {
     "source": "Bleeping Computer",
-    "title": "Trend Micro discloses data breach after NemesIIS attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-    "published": "2026-12-15 16:00:30"
+    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+    "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "published": "2026-12-16 18:15:05"
   },
   {
     "source": "Bleeping Computer",
-    "title": "Cloud security: Credentials can be rotated, but trust can't",
-    "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-    "published": "2026-12-15 15:01:11"
+    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+    "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+    "published": "2026-12-16 16:46:07"
   }
 ]
