@@ -1,5 +1,41 @@
 [
   {
+    "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+    "link": "https://arxiv.org/abs/2612.22966",
+    "published": "2026-12-16 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+    "link": "https://arxiv.org/abs/2612.22969",
+    "published": "2026-12-16 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "published": "2026-12-16 00:00:00",
+    "source": "OpenAI News"
+  },
+  {
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "published": "2026-12-15 18:00:53",
+    "source": "Hugging Face Blog"
+  },
+  {
+    "title": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "published": "2026-12-15 18:00:00",
+    "source": "OpenAI News"
+  },
+  {
+    "title": "A more helpful creative agent in Google Flow",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "published": "2026-12-15 18:00:00",
+    "source": "Google AI Blog"
+  },
+  {
     "title": "How Gemini 4 is helping scientists accelerate their research",
     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
     "published": "2026-12-15 17:30:00",
@@ -12,46 +48,10 @@
     "source": "Hugging Face Blog"
   },
   {
-    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "published": "2026-12-15 15:13:08",
-    "source": "Hugging Face Blog"
-  },
-  {
-    "title": "How scientists really use AI, according to new data",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-    "published": "2026-12-15 15:00:00",
-    "source": "Google AI Blog"
-  },
-  {
     "title": "AI taught robots to think. Now they need to learn to move.",
     "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
     "published": "2026-12-15 08:24:23",
     "source": "MIT Technology Review AI"
-  },
-  {
-    "title": "How Meesho lets AI clear low-risk pull requests",
-    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "published": "2026-12-15 08:00:00",
-    "source": "OpenAI News"
-  },
-  {
-    "title": "AI use is accelerating. So is the gap between companies.",
-    "link": "https://openai.com/index/enterprise-ai-in-2027",
-    "published": "2026-12-15 06:00:00",
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-    "link": "https://arxiv.org/abs/2612.19048",
-    "published": "2026-12-15 05:00:00",
-    "source": "arXiv AI"
-  },
-  {
-    "title": "The Last Mile of Model Safety: Targeted Model Repair",
-    "link": "https://arxiv.org/abs/2612.19057",
-    "published": "2026-12-15 05:00:00",
-    "source": "arXiv AI"
   },
   {
     "title": "We might be easier to clone than we think",
