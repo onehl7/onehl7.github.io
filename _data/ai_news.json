@@ -1,5 +1,29 @@
 [
   {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "published": "2026-12-16 16:00:00",
+    "source": "Google AI Blog"
+  },
+  {
+    "title": "Bots have taken over the internet. The data confirms it",
+    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "published": "2026-12-16 14:00:00",
+    "source": "MIT Technology Review AI"
+  },
+  {
+    "title": "Modernizing enterprise infrastructure for AI",
+    "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "published": "2026-12-16 13:30:00",
+    "source": "MIT Technology Review AI"
+  },
+  {
+    "title": "Hugging Face Memo Series",
+    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "published": "2026-12-16 12:20:44",
+    "source": "Hugging Face Blog"
+  },
+  {
     "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
     "link": "https://arxiv.org/abs/2612.22966",
     "published": "2026-12-16 05:00:00",
@@ -18,45 +42,21 @@
     "source": "OpenAI News"
   },
   {
-    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "published": "2026-12-15 18:00:53",
-    "source": "Hugging Face Blog"
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "published": "2026-12-16 00:00:00",
+    "source": "OpenAI News"
   },
   {
-    "title": "Dynamic Weird Machine Programming",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
-    "published": "2026-12-15 18:00:00",
-    "source": "OpenAI News"
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "link": "https://huggingface.co/blog/tokenizers-v1-release",
+    "published": "2026-12-16 00:00:00",
+    "source": "Hugging Face Blog"
   },
   {
     "title": "A more helpful creative agent in Google Flow",
     "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
     "published": "2026-12-15 18:00:00",
     "source": "Google AI Blog"
-  },
-  {
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "published": "2026-12-15 17:30:00",
-    "source": "Google AI Blog"
-  },
-  {
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "published": "2026-12-15 15:47:52",
-    "source": "Hugging Face Blog"
-  },
-  {
-    "title": "AI taught robots to think. Now they need to learn to move.",
-    "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-    "published": "2026-12-15 08:24:23",
-    "source": "MIT Technology Review AI"
-  },
-  {
-    "title": "We might be easier to clone than we think",
-    "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-    "published": "2026-12-14 18:07:49",
-    "source": "MIT Technology Review AI"
   }
 ]
