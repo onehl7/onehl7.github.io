@@ -1,6 +1,24 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "published": "2026-12-17 01:34:34"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+    "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+    "published": "2026-12-16 22:32:21"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Hostelworld data breach exposes guest bookings, contact details",
+    "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+    "published": "2026-12-16 21:37:40"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "Resy dining reservation service taken offline after security incident",
     "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
     "published": "2026-12-16 20:46:03"
@@ -10,23 +28,5 @@
     "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
     "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
     "published": "2026-12-16 20:42:34"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-    "published": "2026-12-16 19:04:36"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-    "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-    "published": "2026-12-16 18:15:05"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-    "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-    "published": "2026-12-16 16:46:07"
   }
 ]
