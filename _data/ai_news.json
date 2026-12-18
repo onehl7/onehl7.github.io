@@ -1,62 +1,62 @@
 [
   {
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "published": "2026-12-16 16:00:00",
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "published": "2026-12-17 22:51:03",
+    "source": "Hugging Face Blog"
+  },
+  {
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "published": "2026-12-17 19:24:18",
+    "source": "Hugging Face Blog"
+  },
+  {
+    "title": "Global post-election report",
+    "link": "https://openai.com/index/global-post-election-report",
+    "published": "2026-12-17 17:00:00",
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "published": "2026-12-17 17:00:00",
     "source": "Google AI Blog"
+  },
+  {
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "published": "2026-12-17 17:00:00",
+    "source": "Google AI Blog"
+  },
+  {
+    "title": "These 10 charts show what changed in AI in 2026",
+    "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "published": "2026-12-17 09:40:09",
+    "source": "MIT Technology Review AI"
+  },
+  {
+    "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+    "link": "https://arxiv.org/abs/2612.25152",
+    "published": "2026-12-17 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "Calibrating Agentic LLMs for Clinical Prediction",
+    "link": "https://arxiv.org/abs/2612.25160",
+    "published": "2026-12-17 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "published": "2026-12-17 00:00:00",
+    "source": "OpenAI News"
   },
   {
     "title": "Bots have taken over the internet. The data confirms it",
     "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
     "published": "2026-12-16 14:00:00",
     "source": "MIT Technology Review AI"
-  },
-  {
-    "title": "Modernizing enterprise infrastructure for AI",
-    "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-    "published": "2026-12-16 13:30:00",
-    "source": "MIT Technology Review AI"
-  },
-  {
-    "title": "Hugging Face Memo Series",
-    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-    "published": "2026-12-16 12:20:44",
-    "source": "Hugging Face Blog"
-  },
-  {
-    "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-    "link": "https://arxiv.org/abs/2612.22966",
-    "published": "2026-12-16 05:00:00",
-    "source": "arXiv AI"
-  },
-  {
-    "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-    "link": "https://arxiv.org/abs/2612.22969",
-    "published": "2026-12-16 05:00:00",
-    "source": "arXiv AI"
-  },
-  {
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "published": "2026-12-16 00:00:00",
-    "source": "OpenAI News"
-  },
-  {
-    "title": "How Brex is testing Daybreak to speed up security reviews",
-    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "published": "2026-12-16 00:00:00",
-    "source": "OpenAI News"
-  },
-  {
-    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-    "link": "https://huggingface.co/blog/tokenizers-v1-release",
-    "published": "2026-12-16 00:00:00",
-    "source": "Hugging Face Blog"
-  },
-  {
-    "title": "A more helpful creative agent in Google Flow",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-    "published": "2026-12-15 18:00:00",
-    "source": "Google AI Blog"
   }
 ]
