@@ -1,32 +1,32 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "published": "2026-12-18 22:41:27"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "FreshBooks takes accounting platform offline after security threat",
+    "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "published": "2026-12-18 21:11:31"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+    "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "published": "2026-12-18 20:12:09"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "published": "2026-12-18 19:54:51"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "Chatbots Are Your Frontline and Your Biggest Risk",
     "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
     "published": "2026-12-18 15:00:10"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-    "published": "2026-12-18 11:24:48"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-    "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-    "published": "2026-12-18 10:20:40"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-    "published": "2026-12-18 09:16:32"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "1Password links November security breach to fake job interview",
-    "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-    "published": "2026-12-18 08:13:51"
   }
 ]
