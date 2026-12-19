@@ -1,6 +1,18 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+    "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+    "published": "2026-12-19 15:26:32"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "published": "2026-12-19 15:17:34"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
     "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
     "published": "2026-12-18 22:41:27"
@@ -16,17 +28,5 @@
     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
     "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
     "published": "2026-12-18 20:12:09"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Side-channel attack could leak 1Password vault data to any site",
-    "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-    "published": "2026-12-18 19:54:51"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-    "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-    "published": "2026-12-18 15:00:10"
   }
 ]
