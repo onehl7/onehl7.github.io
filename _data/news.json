@@ -1,6 +1,12 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "published": "2026-12-20 15:26:44"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
     "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
     "published": "2026-12-19 15:26:32"
@@ -22,11 +28,5 @@
     "title": "FreshBooks takes accounting platform offline after security threat",
     "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
     "published": "2026-12-18 21:11:31"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-    "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-    "published": "2026-12-18 20:12:09"
   }
 ]
