@@ -24,18 +24,6 @@
     "source": "Hugging Face Blog"
   },
   {
-    "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-    "link": "https://arxiv.org/abs/2612.27260",
-    "published": "2026-12-18 05:00:00",
-    "source": "arXiv AI"
-  },
-  {
-    "title": "Reliable Activation Steering under Sampling",
-    "link": "https://arxiv.org/abs/2612.27282",
-    "published": "2026-12-18 05:00:00",
-    "source": "arXiv AI"
-  },
-  {
     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
     "link": "https://huggingface.co/blog/qwen4-harness-adapters",
     "published": "2026-12-18 00:00:00",
