@@ -1,50 +1,62 @@
 [
   {
+    "title": "Why biologists sense an AI reckoning ahead",
+    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "published": "2026-12-21 19:26:41",
+    "source": "MIT Technology Review AI"
+  },
+  {
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "published": "2026-12-21 18:12:39",
+    "source": "Hugging Face Blog"
+  },
+  {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "published": "2026-12-21 17:08:49",
+    "source": "Hugging Face Blog"
+  },
+  {
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "published": "2026-12-21 16:00:00",
+    "source": "Google AI Blog"
+  },
+  {
+    "title": "Introducing OpenAI Voyager",
+    "link": "https://openai.com/index/voyager",
+    "published": "2026-12-21 14:00:00",
+    "source": "OpenAI News"
+  },
+  {
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "link": "https://openai.com/index/gpt-ada-physics",
+    "published": "2026-12-21 06:00:00",
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+    "link": "https://arxiv.org/abs/2612.29581",
+    "published": "2026-12-21 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+    "link": "https://arxiv.org/abs/2612.29645",
+    "published": "2026-12-21 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
     "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
     "published": "2026-12-18 16:00:00",
     "source": "Google AI Blog"
   },
   {
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "link": "https://openai.com/index/human-oversight-of-ai-research",
-    "published": "2026-12-18 11:30:00",
-    "source": "OpenAI News"
-  },
-  {
-    "title": "How we built Intelligent UI in ChatGPT",
-    "link": "https://openai.com/index/how-we-built-intelligent-ui",
-    "published": "2026-12-18 08:00:00",
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "published": "2026-12-18 05:00:13",
-    "source": "Hugging Face Blog"
-  },
-  {
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "published": "2026-12-18 00:00:00",
-    "source": "Hugging Face Blog"
-  },
-  {
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "published": "2026-12-17 17:00:00",
-    "source": "Google AI Blog"
-  },
-  {
     "title": "These 10 charts show what changed in AI in 2026",
     "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
     "published": "2026-12-17 09:40:09",
-    "source": "MIT Technology Review AI"
-  },
-  {
-    "title": "Bots have taken over the internet. The data confirms it",
-    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-    "published": "2026-12-16 14:00:00",
     "source": "MIT Technology Review AI"
   }
 ]
