@@ -1,6 +1,18 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+    "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+    "published": "2026-12-23 20:56:29"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Australian agencies pause online services over holidays to thwart hackers",
+    "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+    "published": "2026-12-23 20:19:22"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "W3C resets all account passwords after hackers breach its systems",
     "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
     "published": "2026-12-23 18:33:14"
@@ -16,17 +28,5 @@
     "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
     "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
     "published": "2026-12-23 15:00:10"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Game marketplace itch.io discloses data breach affecting early users",
-    "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-    "published": "2026-12-23 13:54:39"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Financial services giant Voya discloses data breach affecting advisors",
-    "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-    "published": "2026-12-23 10:40:05"
   }
 ]
