@@ -1,39 +1,39 @@
 [
   {
-    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-    "link": "https://openai.com/index/chatgpt-financial-services-updates",
-    "published": "2026-12-22 19:00:00",
-    "source": "OpenAI News"
-  },
-  {
-    "title": "An update on OpenAI’s approach to safety cases",
-    "link": "https://openai.com/index/openai-safety-cases-update",
-    "published": "2026-12-22 12:00:00",
-    "source": "OpenAI News"
-  },
-  {
-    "title": "AI in science: 5 existential questions, answered",
-    "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-    "published": "2026-12-22 10:00:00",
+    "title": "See the data behind our investigation of deaths at the border",
+    "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "published": "2026-12-23 17:00:00",
     "source": "MIT Technology Review AI"
   },
   {
-    "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-    "link": "https://arxiv.org/abs/2612.31364",
-    "published": "2026-12-22 05:00:00",
-    "source": "arXiv AI"
-  },
-  {
-    "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-    "link": "https://arxiv.org/abs/2612.31382",
-    "published": "2026-12-22 05:00:00",
-    "source": "arXiv AI"
-  },
-  {
-    "title": "Why biologists sense an AI reckoning ahead",
-    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-    "published": "2026-12-21 19:26:41",
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "published": "2026-12-23 17:00:00",
     "source": "MIT Technology Review AI"
+  },
+  {
+    "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+    "link": "https://arxiv.org/abs/2612.35591",
+    "published": "2026-12-23 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+    "link": "https://arxiv.org/abs/2612.35695",
+    "published": "2026-12-23 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "Animating worlds",
+    "link": "https://openai.com/index/animating-worlds",
+    "published": "2026-12-23 00:00:00",
+    "source": "OpenAI News"
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "published": "2026-12-23 00:00:00",
+    "source": "OpenAI News"
   },
   {
     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
