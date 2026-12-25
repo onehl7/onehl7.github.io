@@ -1,6 +1,12 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "Singapore healthcare data breach impacts 1.1 million people",
+    "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "published": "2026-12-24 20:35:45"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
     "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
     "published": "2026-12-24 14:00:43"
@@ -22,11 +28,5 @@
     "title": "MongoDB warns of critical flaw enabling admin password resets",
     "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
     "published": "2026-12-24 09:49:51"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-    "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-    "published": "2026-12-23 20:56:29"
   }
 ]
