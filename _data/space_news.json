@@ -1,6 +1,18 @@
 [
   {
     "source": "NASA",
+    "title": "NASA\u2019s Hubble Telescope Spots Host Star Stripping Planet\u2019s Atmosphere",
+    "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+    "published": "2026-12-24 10:00:00"
+  },
+  {
+    "source": "NASA",
+    "title": "APOD: 2026 December 24 \u2013 A Christmas Tree Star Cluster in X-Rays",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+    "published": "2026-12-24 05:05:00"
+  },
+  {
+    "source": "NASA",
     "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
     "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
     "published": "2026-12-23 22:42:08"
@@ -16,17 +28,5 @@
     "title": "NASA\u2019s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
     "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
     "published": "2026-12-23 16:02:41"
-  },
-  {
-    "source": "NASA",
-    "title": "Christmas in Low Earth Orbit",
-    "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-    "published": "2026-12-23 15:53:02"
-  },
-  {
-    "source": "NASA",
-    "title": "APOD: 2026 December 23 \u2013 The Missing Corpse in SNR G156.2+5.7",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-    "published": "2026-12-23 05:05:00"
   }
 ]
