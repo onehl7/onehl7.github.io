@@ -1,6 +1,12 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "published": "2026-12-25 15:21:32"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "Singapore healthcare data breach impacts 1.1 million people",
     "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
     "published": "2026-12-24 20:35:45"
@@ -22,11 +28,5 @@
     "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
     "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
     "published": "2026-12-24 10:50:25"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "MongoDB warns of critical flaw enabling admin password resets",
-    "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-    "published": "2026-12-24 09:49:51"
   }
 ]
