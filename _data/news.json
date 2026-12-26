@@ -1,6 +1,24 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "published": "2026-12-26 16:49:38"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "published": "2026-12-26 15:32:34"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "published": "2026-12-26 14:31:40"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
     "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
     "published": "2026-12-25 15:21:32"
@@ -10,23 +28,5 @@
     "title": "Singapore healthcare data breach impacts 1.1 million people",
     "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
     "published": "2026-12-24 20:35:45"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-    "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-    "published": "2026-12-24 14:00:43"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-    "published": "2026-12-24 13:02:50"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-    "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-    "published": "2026-12-24 10:50:25"
   }
 ]
