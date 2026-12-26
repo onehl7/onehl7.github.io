@@ -1,6 +1,12 @@
 [
   {
     "source": "NASA",
+    "title": "APOD: 2026 December 25 \u2013 Star Forming Region S106: The Celestial Snow Angel",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+    "published": "2026-12-25 05:05:00"
+  },
+  {
+    "source": "NASA",
     "title": "NASA\u2019s Hubble Telescope Spots Host Star Stripping Planet\u2019s Atmosphere",
     "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
     "published": "2026-12-24 10:00:00"
@@ -22,11 +28,5 @@
     "title": "NASA\u2019s MoonFall Lunar Drones Taking Shape at JPL",
     "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
     "published": "2026-12-23 17:00:09"
-  },
-  {
-    "source": "NASA",
-    "title": "NASA\u2019s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-    "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-    "published": "2026-12-23 16:02:41"
   }
 ]
