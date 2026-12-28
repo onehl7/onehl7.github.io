@@ -1,6 +1,12 @@
 [
   {
     "source": "NASA",
+    "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+    "published": "2026-12-27 05:05:00"
+  },
+  {
+    "source": "NASA",
     "title": "APOD: 2026 December 26 \u2013 Starry Night by Jean-Fran\u00e7ois Millet",
     "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
     "published": "2026-12-26 05:05:00"
@@ -22,11 +28,5 @@
     "title": "APOD: 2026 December 24 \u2013 A Christmas Tree Star Cluster in X-Rays",
     "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
     "published": "2026-12-24 05:05:00"
-  },
-  {
-    "source": "NASA",
-    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-    "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-    "published": "2026-12-23 22:42:08"
   }
 ]
