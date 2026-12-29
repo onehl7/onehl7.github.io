@@ -1,6 +1,12 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "Japan suspends some online services after My Number Portal breach",
+    "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "published": "2026-12-28 22:51:08"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "Blackboard confirms security breach behind global LMS outage",
     "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
     "published": "2026-12-28 21:37:41"
@@ -22,11 +28,5 @@
     "title": "Anthropic removes Claude app system scanner after privacy backlash",
     "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
     "published": "2026-12-28 15:23:54"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Microsoft to disable Exchange Online basic auth by default in January",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-    "published": "2026-12-28 14:39:18"
   }
 ]
