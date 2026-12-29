@@ -1,32 +1,32 @@
 [
   {
     "source": "Bleeping Computer",
-    "title": "Japan suspends some online services after My Number Portal breach",
-    "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-    "published": "2026-12-28 22:51:08"
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "published": "2026-12-29 19:17:32"
   },
   {
     "source": "Bleeping Computer",
-    "title": "Blackboard confirms security breach behind global LMS outage",
-    "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-    "published": "2026-12-28 21:37:41"
+    "title": "Wyoming declares state of emergency after flood of cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "published": "2026-12-29 16:32:43"
   },
   {
     "source": "Bleeping Computer",
-    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-    "published": "2026-12-28 19:59:35"
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "published": "2026-12-29 15:00:16"
   },
   {
     "source": "Bleeping Computer",
-    "title": "Mistral AI discloses breach, asks users to rotate credentials",
-    "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-    "published": "2026-12-28 15:45:22"
+    "title": "Hidden Claude Code data collector used on less than 10% of users",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "published": "2026-12-29 14:43:10"
   },
   {
     "source": "Bleeping Computer",
-    "title": "Anthropic removes Claude app system scanner after privacy backlash",
-    "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-    "published": "2026-12-28 15:23:54"
+    "title": "Red Hat takes Ansible Galaxy offline following security breach",
+    "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+    "published": "2026-12-29 12:28:42"
   }
 ]
