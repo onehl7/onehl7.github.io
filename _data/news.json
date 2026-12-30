@@ -1,6 +1,12 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "published": "2026-12-29 20:36:45"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
     "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
     "published": "2026-12-29 19:17:32"
@@ -22,11 +28,5 @@
     "title": "Hidden Claude Code data collector used on less than 10% of users",
     "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
     "published": "2026-12-29 14:43:10"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Red Hat takes Ansible Galaxy offline following security breach",
-    "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-    "published": "2026-12-29 12:28:42"
   }
 ]
