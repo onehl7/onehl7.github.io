@@ -1,9 +1,27 @@
 [
   {
-    "title": "6 ways to stick to your 2027 resolutions with Search",
-    "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-    "published": "2026-12-28 16:00:00",
+    "title": "60 of our biggest announcements in 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "published": "2026-12-29 15:00:00",
     "source": "Google AI Blog"
+  },
+  {
+    "title": "The latest AI news we announced in December 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "published": "2026-12-29 15:00:00",
+    "source": "Google AI Blog"
+  },
+  {
+    "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+    "link": "https://arxiv.org/abs/2612.41482",
+    "published": "2026-12-29 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "Penelope Chess: Two Paths to Victory",
+    "link": "https://arxiv.org/abs/2612.41516",
+    "published": "2026-12-29 05:00:00",
+    "source": "arXiv AI"
   },
   {
     "title": "AI is giving people an extreme case of future shock",
@@ -40,11 +58,5 @@
     "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
     "published": "2026-12-21 17:08:49",
     "source": "Hugging Face Blog"
-  },
-  {
-    "title": "70 of our most helpful tips and prompts of 2026",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "published": "2026-12-21 16:00:00",
-    "source": "Google AI Blog"
   }
 ]
