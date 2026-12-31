@@ -1,32 +1,32 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "published": "2026-12-31 16:14:11"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "published": "2026-12-31 15:49:47"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "published": "2026-12-31 14:45:30"
+  },
+  {
+    "source": "Bleeping Computer",
+    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+    "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "published": "2026-12-31 08:15:23"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
     "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
     "published": "2026-12-30 22:47:28"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Princess Cruises phishing emails use real customer booking data",
-    "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-    "published": "2026-12-30 16:31:42"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-    "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-    "published": "2026-12-30 15:26:18"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Apache Software Foundation discloses breach, resets credentials",
-    "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-    "published": "2026-12-30 13:58:29"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Webinar: Why protecting passwords is no longer enough",
-    "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
-    "published": "2026-12-30 13:10:18"
   }
 ]
