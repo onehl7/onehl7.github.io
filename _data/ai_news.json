@@ -1,5 +1,17 @@
 [
   {
+    "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+    "link": "https://arxiv.org/abs/2612.45468",
+    "published": "2026-12-30 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
+    "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+    "link": "https://arxiv.org/abs/2612.45484",
+    "published": "2026-12-30 05:00:00",
+    "source": "arXiv AI"
+  },
+  {
     "title": "60 of our biggest announcements in 2026",
     "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
     "published": "2026-12-29 15:00:00",
@@ -10,18 +22,6 @@
     "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
     "published": "2026-12-29 15:00:00",
     "source": "Google AI Blog"
-  },
-  {
-    "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-    "link": "https://arxiv.org/abs/2612.41482",
-    "published": "2026-12-29 05:00:00",
-    "source": "arXiv AI"
-  },
-  {
-    "title": "Penelope Chess: Two Paths to Victory",
-    "link": "https://arxiv.org/abs/2612.41516",
-    "published": "2026-12-29 05:00:00",
-    "source": "arXiv AI"
   },
   {
     "title": "AI is giving people an extreme case of future shock",
