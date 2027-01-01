@@ -1,15 +1,21 @@
 [
   {
-    "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
-    "link": "https://arxiv.org/abs/2612.45468",
-    "published": "2026-12-30 05:00:00",
+    "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+    "link": "https://arxiv.org/abs/2612.47202",
+    "published": "2026-12-31 05:00:00",
     "source": "arXiv AI"
   },
   {
-    "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
-    "link": "https://arxiv.org/abs/2612.45484",
-    "published": "2026-12-30 05:00:00",
+    "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+    "link": "https://arxiv.org/abs/2612.47203",
+    "published": "2026-12-31 05:00:00",
     "source": "arXiv AI"
+  },
+  {
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "link": "https://huggingface.co/blog/agentic-resource-discovery",
+    "published": "2026-12-30 00:00:00",
+    "source": "Hugging Face Blog"
   },
   {
     "title": "60 of our biggest announcements in 2026",
@@ -51,12 +57,6 @@
     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
     "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
     "published": "2026-12-21 18:12:39",
-    "source": "Hugging Face Blog"
-  },
-  {
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "published": "2026-12-21 17:08:49",
     "source": "Hugging Face Blog"
   }
 ]
