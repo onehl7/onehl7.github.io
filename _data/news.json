@@ -1,6 +1,12 @@
 [
   {
     "source": "Bleeping Computer",
+    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "published": "2026-12-31 20:56:54"
+  },
+  {
+    "source": "Bleeping Computer",
     "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
     "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
     "published": "2026-12-31 16:14:11"
@@ -22,11 +28,5 @@
     "title": "New Vim flaw allows Linux, macOS command execution when opening files",
     "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
     "published": "2026-12-31 08:15:23"
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-    "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-    "published": "2026-12-30 22:47:28"
   }
 ]
