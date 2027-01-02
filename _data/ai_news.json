@@ -1,20 +1,20 @@
 [
   {
-    "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-    "link": "https://arxiv.org/abs/2612.47202",
-    "published": "2026-12-31 05:00:00",
+    "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+    "link": "https://arxiv.org/abs/2612.49216",
+    "published": "2027-01-01 05:00:00",
     "source": "arXiv AI"
   },
   {
-    "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-    "link": "https://arxiv.org/abs/2612.47203",
-    "published": "2026-12-31 05:00:00",
+    "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+    "link": "https://arxiv.org/abs/2612.49247",
+    "published": "2027-01-01 05:00:00",
     "source": "arXiv AI"
   },
   {
     "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
     "link": "https://huggingface.co/blog/agentic-resource-discovery",
-    "published": "2026-12-30 00:00:00",
+    "published": "2026-12-31 00:00:00",
     "source": "Hugging Face Blog"
   },
   {
